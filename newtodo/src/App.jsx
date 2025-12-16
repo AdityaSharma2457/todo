@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import Button from './components/button'
 import Navbar from './components/navbar'
-import "./app.css"
+import "./App.css"
 import { v4 as uuidv4 } from 'uuid';
 import Speechbtn from './components/speechbtn';
 import { useForm } from "react-hook-form"
