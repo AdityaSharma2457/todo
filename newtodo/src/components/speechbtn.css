@@ -1,0 +1,14 @@
+@keyframes pulse {
+  from { transform: scale(1); }
+  to   { transform: scale(1.15); }
+}
+.i304{
+    display:none;
+}
+
+.listening {
+  animation: pulse 1s infinite alternate;
+  color:red;
+}
+
+
