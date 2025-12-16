@@ -3,7 +3,7 @@ import Button from './components/button'
 import Navbar from './components/navbar'
 import "./App.css"
 import { v4 as uuidv4 } from 'uuid';
-import Speechbtn from './components/speechbtn';
+import Speechbtn from './components/Speechbtn';
 import { useForm } from "react-hook-form"
 function App() {
 
